@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="card bg-dark text-light">
+            <div class="card-header text-center">
+                <h3>Apply to Join HYPE_SQUAD ⚡</h3>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    <div class="mb-3">
+                        <label class="form-label">Shill Username (what you want to be called in the squad)</label>
+                        <input type="text" name="username" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Telegram Phone Number (full international format, e.g. +1234567890) <span class="text-danger">*</span></label>
+                        <input type="tel" name="telegram" class="form-control" placeholder="+1234567890" required>
+                        <small class="text-muted">We need this to add you to the private group.</small>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Twitter/X Handle (optional but recommended)</label>
+                        <input type="text" name="twitter" class="form-control" placeholder="@yourhandle">
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-warning btn-lg">Submit Application →</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

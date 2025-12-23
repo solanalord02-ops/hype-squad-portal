@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center hero">
+    <h1 class="display-4 mb-4">JOIN THE <span class="text-warning">HYPE_SQUAD</span></h1>
+    <p class="lead">The Elite Web3 Shill & Raid Team</p>
+    <a href="{{ url_for('apply') }}" class="btn btn-lg btn-warning mt-3">Become a Raider ⚡</a>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card bg-dark text-light h-100">
+            <div class="card-body text-center">
+                <h3>🔥 What is Shilling?</h3>
+                <p>Promoting crypto projects with genuine hype on Twitter, Telegram, Discord. You spread the word, build community, and help projects moon!</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark text-light h-100">
+            <div class="card-body text-center">
+                <h3>🚀 What is Raiding?</h3>
+                <p>Coordinated team efforts — we drop memes, comments, likes, and energy at the right time to create massive buzz.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card bg-dark text-light h-100">
+            <div class="card-body text-center">
+                <h3>💰 Why Join?</h3>
+                <p>Learn pro skills, get paid gigs, level up in web3, and be part of a real squad that moves markets.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="mt-5 text-center">
+    <h2>No experience? No problem.</h2>
+    <p>We train you. Just bring energy.</p>
+    <a href="{{ url_for('apply') }}" class="btn btn-lg btn-success">Apply Now →</a>
+</div>
+{% endblock %}

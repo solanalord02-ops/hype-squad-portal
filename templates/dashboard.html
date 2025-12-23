@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+    <h2>Application Status</h2>
+    <div class="card bg-dark text-light mx-auto" style="max-width: 500px;">
+        <div class="card-body">
+            <h4>Username: {{ applicant.username }}</h4>
+            <p>Telegram: {{ applicant.telegram_number }}</p>
+            {% if applicant.twitter_handle %}
+                <p>Twitter: {{ applicant.twitter_handle }}</p>
+            {% endif %}
+            <p>Quiz Score: <strong>{{ applicant.quiz_score }}%</strong></p>
+            <p>Status: 
+                {% if applicant.status == 'Pending' %}
+                    <span class="badge bg-warning text-dark fs-5">⏳ Pending Review</span>
+                {% elif applicant.status == 'Approved' %}
+                    <span class="badge bg-success fs-5">✅ Approved! Check Telegram</span>
+                {% elif applicant.status == 'Declined' %}
+                    <span class="badge bg-danger fs-5">❌ Declined</span>
+                {% endif %}
+            </p>
+            <small>Applied on: {{ applicant.applied_at.strftime('%Y-%m-%d %H:%M') }} UTC</small>
+        </div>
+    </div>
+    {% if applicant.status == 'Pending' %}
+        <p class="mt-4">We'll review your application soon. Hang tight, raider! ⚡</p>
+    {% endif %}
+</div>
+{% endblock %}

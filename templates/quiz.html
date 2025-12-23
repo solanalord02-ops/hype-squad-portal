@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card bg-dark text-light">
+            <div class="card-header text-center">
+                <h3>Quick Raider Test</h3>
+                <p class="mb-0">Answer these 5 questions honestly – it helps us know your vibe.</p>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    <h5>1. What's the main goal of shilling?</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="a" required>
+                        <label class="form-check-label">Make quick money by pumping scams</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="b">
+                        <label class="form-check-label">Build real community and excitement for legit projects</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q1" value="c">
+                        <label class="form-check-label">Spam everywhere until banned</label>
+                    </div>
+
+                    <hr>
+                    <h5>2. When raiding a Twitter space, what's most effective?</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="a">
+                        <label class="form-check-label">Post random links nonstop</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="b">
+                        <label class="form-check-label">Copy-paste the same message 100 times</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q2" value="c">
+                        <label class="form-check-label">Engage naturally, ask questions, drop memes, show real energy</label>
+                    </div>
+
+                    <hr>
+                    <h5>3. Best way to avoid getting shadowbanned on Twitter/X?</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="a">
+                        <label class="form-check-label">Act like a human: vary posts, engage genuinely, take breaks</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="b">
+                        <label class="form-check-label">Use 10 accounts at once from same IP</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q3" value="c">
+                        <label class="form-check-label">Only post links</label>
+                    </div>
+
+                    <hr>
+                    <h5>4. What's a good shill post look like?</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="a">
+                        <label class="form-check-label">Just "BUY NOW OR POOR"</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="b">
+                        <label class="form-check-label">Real excitement + meme + tag + reason why the project is fire</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q4" value="c">
+                        <label class="form-check-label">Only emojis</label>
+                    </div>
+
+                    <hr>
+                    <h5>5. When the squad leader says "RAID IN 5", what do you do?</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q5" value="a">
+                        <label class="form-check-label">Ignore it</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q5" value="b">
+                        <label class="form-check-label">Ask "what raid?"</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="q5" value="c">
+                        <label class="form-check-label">Get ready, check the target, prepare your best content</label>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-success btn-lg">Submit Test</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-6 col-lg-4">
+        <div class="card bg-dark text-light border-warning">
+            <div class="card-header text-center bg-warning text-dark">
+                <h4>👤 Applicant Dashboard Login</h4>
+            </div>
+            <div class="card-body">
+                <p class="text-center">Enter your Telegram phone number to check your application status</p>
+                <form method="POST">
+                    <div class="mb-3">
+                        <label class="form-label">Telegram Phone Number</label>
+                        <input type="tel" name="telegram" class="form-control bg-secondary text-light border-warning" 
+                               placeholder="+1234567890" required autofocus>
+                        <small class="text-muted">Use the same number you applied with</small>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-warning btn-lg px-5">Check Status ⚡</button>
+                    </div>
+                </form>
+                <div class="text-center mt-4">
+                    <p>New raider? <a href="{{ url_for('apply') }}" class="text-warning">Apply here first →</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

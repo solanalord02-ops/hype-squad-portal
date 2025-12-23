@@ -1,0 +1,174 @@
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-attachment: fixed;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+}
+
+.btn-warning {
+    background: linear-gradient(45deg, #ffd700, #ffaa00);
+    border: none;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.btn-warning:hover {
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+    transform: scale(1.05);
+}
+
+.card {
+    background: rgba(0, 0, 0, 0.6) !important;
+    border: 1px solid #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+}
+
+.hero {
+    padding: 60px 0;
+    text-shadow: 0 0 15px gold;
+}
+
+.navbar-brand {
+    font-size: 1.8rem;
+    text-shadow: 0 0 10px gold;
+}
+
+.badge {
+    padding: 0.5em 1em;
+    font-size: 1rem;
+}
+
+.navbar-nav .nav-link {
+    color: #ffd700 !important;
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+    transition: all 0.3s;
+}
+.navbar-nav .nav-link:hover {
+    color: #fff !important;
+    text-shadow: 0 0 15px #ffd700;
+    transform: scale(1.05);
+}
+
+/* Better mobile experience */
+@media (max-width: 768px) {
+    .hero {
+        padding: 40px 20px !important;
+    }
+    
+    h1.display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+    
+    .btn-lg {
+        padding: 12px 24px;
+        font-size: 1.1rem;
+    }
+    
+    /* Make navbar hamburger icon glow */
+    .navbar-toggler {
+        border-color: #ffd700;
+    }
+    
+    .navbar-toggler-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffd700' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+}
+
+/* Bigger tap targets on mobile */
+.btn, .form-control, .nav-link {
+    min-height: 44px; /* Apple/Android recommended touch target */
+}
+
+/* Epic Neon Hamburger Icon */
+.navbar-toggler {
+    border: 2px solid #00ffff !important;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.8);
+    padding: 8px;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 255, 255, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    filter: drop-shadow(0 0 8px #00ffff);
+}
+
+/* Subtle glitch animation on hover/tap */
+.navbar-toggler:hover, .navbar-toggler:focus {
+    animation: glitch 0.3s infinite alternate;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 1);
+}
+
+@keyframes glitch {
+    0% { transform: translate(0); }
+    20% { transform: translate(-2px, 2px); }
+    40% { transform: translate(2px, -2px); }
+    60% { transform: translate(-2px, -2px); }
+    80% { transform: translate(2px, 2px); }
+    100% { transform: translate(0); }
+}
+
+/* Dropdown menu glow */
+.navbar-collapse {
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid #00ffff;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+
+/* Fixed menu button glow */
+.menu-btn {
+    border: 2px solid #ffd700 !important;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+.menu-btn .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffd700' stroke-linecap='round' stroke-miterlimit='10' stroke-width='3' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Offcanvas drawer holographic style */
+.offcanvas {
+    background: linear-gradient(135deg, rgba(10,10,30,0.95), rgba(30,10,50,0.95)) !important;
+    border-left: 3px solid #ffd700;
+    box-shadow: -10px 0 30px rgba(255, 215, 0, 0.4);
+    width: 280px !important;
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid #ffd700;
+    text-shadow: 0 0 10px #ffd700;
+}
+
+.offcanvas-body .nav-link {
+    color: #ffd700 !important;
+    font-size: 1.2rem;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255,215,0,0.2);
+    transition: all 0.3s;
+}
+
+.offcanvas-body .nav-link:hover {
+    background: rgba(255,215,0,0.1);
+    padding-left: 30px;
+    text-shadow: 0 0 15px #ffd700;
+    transform: scale(1.05);
+}
+
+/* Subtle glitch on open */
+.offcanvas.show {
+    animation: glitchDrawer 0.5s;
+}
+
+@keyframes glitchDrawer {
+    0% { transform: translateX(100%); }
+    80% { transform: translateX(-5px); }
+    90% { transform: translateX(3px); }
+    100% { transform: translateX(0); }
+}
